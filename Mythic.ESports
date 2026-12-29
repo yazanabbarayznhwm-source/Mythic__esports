@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#090a10" />
+<title>Mythic Esports | التقديم للانضمام</title>
+<style>
+:root {
+--bg: #090a10;
+--surface: rgba(18, 21, 34, 0.82);
+--surface-hover: rgba(25, 29, 46, 0.94);
+--border: rgba(139, 92, 246, 0.28);
+--accent: #8b5cf6;
+--accent-2: #3b82f6;
+--text: #f8fafc;
+--muted: #94a3b8;
+--radius: 16px;
+--shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="التنقل الرئيسي">
+<a class="brand" href="#intro">MYTHIC ESPORTS</a>
+<a href="#creators">صناع المحتوى</a>
+<a href="#streamers">الستريمرز</a>
+<a href="#producers">المنتجون</a>
+<a href="#designers">المصممون</a>
+<a href="#writers">كتاب الأفكار</a>
+<a href="#management">الإدارة</a>
+<a href="#players">اللاعبون</a>
+</nav>
+<a class="btn-link" href="#creators">صناع المحتوى</a>
+<a class="btn-link" href="#streamers">الستريمرز</a>
+<a class="btn-link" href="#producers">المنتجون</a>
+<a class="btn-link" href="#designers">المصممون</a>
+<a class="btn-link" href="#writers">كتاب الأفكار</a>
+<a class="btn-link" href="#management">الإدارة</a>
+<a class="btn-link" href="#players">اللاعبون</a>
+</section>
+مقاطع الفيديو، التحديات، والمحتوى الاجتماعي.
+<form class="apply-form" data-role="Content Creators">
+<label for="creators-name">الاسم</label>
+<input id="creators-name" name="name" type="text" required />
+<label for="creators-age">العمر</label>
+<input id="creators-age" name="age" type="number" min="13" max="99" required />
+<label for="creators-country">الدولة</label>
+<input id="creators-country" name="country" type="text" required />
+<label for="creators-why">لماذا كلان ميثيك؟</label>
+<textarea id="creators-why" name="whyMythic" required></textarea>
+<label for="creators-goals">أهدافك</label>
+<textarea id="creators-goals" name="goals" required></textarea>
+<button class="submit-btn" type="submit">إرسال الطلب</button>
+</form>
+</article>
+البث المباشر على Twitch و Kick و YouTube.
+<form class="apply-form" data-role="Streamers">
+<label for="streamers-name">الاسم</label>
+<input id="streamers-name" name="name" type="text" required />
+<label for="streamers-age">العمر</label>
+<input id="streamers-age" name="age" type="number" min="13" max="99" required />
+<label for="streamers-country">الدولة</label>
+<input id="streamers-country" name="country" type="text" required />
+<label for="streamers-why">لماذا كلان ميثيك؟</label>
+<textarea id="streamers-why" name="whyMythic" required></textarea>
+<label for="streamers-goals">أهدافك</label>
+<textarea id="streamers-goals" name="goals" required></textarea>
+المونتاج، المؤثرات البصرية، وإنتاج الفيديو.
+<form class="apply-form" data-role="Producers">
+<label for="producers-name">الاسم</label>
+<input id="producers-name" name="name" type="text" required />
+<label for="producers-age">العمر</label>
+<input id="producers-age" name="age" type="number" min="13" max="99" required />
+<label for="producers-country">الدولة</label>
+<input id="producers-country" name="country" type="text" required />
+<label for="producers-why">لماذا كلان ميثيك؟</label>
+<textarea id="producers-why" name="whyMythic" required></textarea>
+<label for="producers-goals">أهدافك</label>
+<textarea id="producers-goals" name="goals" required></textarea>
+الجرافيك، الصور المصغرة، وتصميم الواجهات.
+<form class="apply-form" data-role="Designers">
+<label for="designers-name">الاسم</label>
+<input id="designers-name" name="name" type="text" required />
+<label for="designers-age">العمر</label>
+<input id="designers-age" name="age" type="number" min="13" max="99" required />
+<label for="designers-country">الدولة</label>
+<input id="designers-country" name="country" type="text" required />
+<label for="designers-why">لماذا كلان ميثيك؟</label>
+<textarea id="designers-why" name="whyMythic" required></textarea>
+<label for="designers-goals">أهدافك</label>
+<textarea id="designers-goals" name="goals" required></textarea>
+كتابة السكربتات والأفكار الإبداعية للمحتوى.
+<form class="apply-form" data-role="Idea Writers">
+<label for="writers-name">الاسم</label>
+<input id="writers-name" name="name" type="text" required />
+<label for="writers-age">العمر</label>
+<input id="writers-age" name="age" type="number" min="13" max="99" required />
+<label for="writers-country">الدولة</label>
+<input id="writers-country" name="country" type="text" required />
+<label for="writers-why">لماذا كلان ميثيك؟</label>
+<textarea id="writers-why" name="whyMythic" required></textarea>
+<label for="writers-goals">أهدافك</label>
+<textarea id="writers-goals" name="goals" required></textarea>
+إدارة الفرق، التنسيق، والإشراف التنظيمي.
+<form class="apply-form" data-role="Management">
+<label for="management-name">الاسم</label>
+<input id="management-name" name="name" type="text" required />
+<label for="management-age">العمر</label>
+<input id="management-age" name="age" type="number" min="13" max="99" required />
+<label for="management-country">الدولة</label>
+<input id="management-country" name="country" type="text" required />
+<label for="management-why">لماذا كلان ميثيك؟</label>
+<textarea id="management-why" name="whyMythic" required></textarea>
+<label for="management-goals">أهدافك</label>
+<textarea id="management-goals" name="goals" required></textarea>
+المنافسة الاحترافية والبطولات الرسمية.
+<form class="apply-form" data-role="Players">
+<label for="players-name">الاسم</label>
+<input id="players-name" name="name" type="text" required />
+<label for="players-age">العمر</label>
+<input id="players-age" name="age" type="number" min="13" max="99" required />
+<label for="players-country">الدولة</label>
+<input id="players-country" name="country" type="text" required />
+<label for="players-why">لماذا كلان ميثيك؟</label>
+<textarea id="players-why" name="whyMythic" required></textarea>
+<label for="players-goals">أهدافك</label>
+<textarea id="players-goals" name="goals" required></textarea>
+</main>
+<script>
+const ENDPOINT_URL = "";
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
